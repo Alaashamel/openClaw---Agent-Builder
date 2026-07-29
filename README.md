@@ -1,5 +1,8 @@
 # OpenClaw Agent Suite
 
+![License](https://img.shields.io/badge/license-MIT-blue.svg) ![Language](https://img.shields.io/badge/language-JavaScript-informational.svg) ![Last Commit](https://img.shields.io/github/last-commit/Alaashamel/openClaw---Agent-Builder)
+
+
 A Vercel-ready AI agent evaluation and debugging platform built with **React + JavaScript + Express + MongoDB + JWT Auth**.
 
 This project is designed as a portfolio-ready proof-of-work for OpenClaw-style AI agent evaluation tasks: trace analysis, rubric scoring, workflow debugging, safety review, and prompt-injection detection.
